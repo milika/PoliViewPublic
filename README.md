@@ -7,7 +7,7 @@ A portable viewer for pictures and videos in one window - built to be the fastes
 Open PowerShell (Windows 10 / 11, 64-bit) and run:
 
 ```powershell
-irm https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1 | iex
+irm https://github.com/milika/PoliViewPublic/raw/main/install.ps1 | iex
 ```
 
 It downloads the newest release from this repository, checks its SHA-256 against the one in the release, unpacks it into `%LOCALAPPDATA%\Programs\PoliView`, adds a "PoliView" Start Menu shortcut (the one Poli View itself makes when it associates file types - that step replaces it, never duplicates it) and starts Poli View. Run the same line again to update: your `PoliConfig.ini` and `logs\` stay. It needs no administrator rights and writes nothing to the registry. To remove Poli View, delete that folder and the shortcut (after associating file types, also undo them in Poli View first).
@@ -20,11 +20,11 @@ Newest version: https://github.com/milika/PoliViewPublic/releases
 
 One line, no admin needed, into `%LOCALAPPDATA%\Programs\PoliView` with a Start Menu shortcut. In PowerShell (Windows 10/11):
 
-    irm https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1 | iex
+    irm https://github.com/milika/PoliViewPublic/raw/main/install.ps1 | iex
 
 In a command prompt (also Windows 7/8.1; run it as administrator the first time so the installer can switch TLS 1.2 on for the old PowerShell):
 
-    powershell -nop -c "iex((New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1'))"
+    powershell -nop -c "iex((New-Object Net.WebClient).DownloadString('https://github.com/milika/PoliViewPublic/raw/main/install.ps1'))"
 
 Download Poli View only from this releases page. Unzip the folder anywhere and run `PoliView.exe`. Poli View checks once a day whether a newer version is on this page (menu: Information > Check For Updates Automatically; switch it off there); it sends only a request for a small version file, with a fixed program name and no identifier, and installs nothing by itself.
 

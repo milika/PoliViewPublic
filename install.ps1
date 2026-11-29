@@ -1,6 +1,6 @@
 # Poli View - one-line installer for Windows (64-bit).
-#   Windows 10/11:  irm https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1 | iex
-#   Windows 7/8.1:  powershell -nop -c "iex((New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1'))"
+#   Windows 10/11:  irm https://github.com/milika/PoliViewPublic/raw/main/install.ps1 | iex
+#   Windows 7/8.1:  powershell -nop -c "iex((New-Object Net.WebClient).DownloadString('https://github.com/milika/PoliViewPublic/raw/main/install.ps1'))"
 # Downloads the newest release from github.com/milika/PoliViewPublic, checks its SHA-256 against the release's SHA256SUMS.txt,
 # unpacks it into %LOCALAPPDATA%\Programs\PoliView (an update keeps PoliConfig.ini and logs\), adds a Start Menu shortcut and starts the program.
 # Works with PowerShell 2.0 (Windows 7) up to 5.1; options (also as environment variables, for the piped form):
