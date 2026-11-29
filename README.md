@@ -18,6 +18,14 @@ Another folder or no start afterwards: `$env:POLIVIEW_DIR = 'D:\Apps\PoliView'` 
 
 Newest version: https://github.com/milika/PoliViewPublic/releases
 
+One line, no admin needed, into `%LOCALAPPDATA%\Programs\PoliView` with a Start Menu shortcut. In PowerShell (Windows 10/11):
+
+    irm https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1 | iex
+
+In a command prompt (also Windows 7/8.1; run it as administrator the first time so the installer can switch TLS 1.2 on for the old PowerShell):
+
+    powershell -nop -c "iex((New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/milika/PoliViewPublic/main/install.ps1'))"
+
 Download Poli View only from this releases page. Unzip the folder anywhere and run `PoliView.exe`. Poli View checks once a day whether a newer version is on this page (menu: Information > Check For Updates Automatically; switch it off there); it sends only a request for a small version file, with a fixed program name and no identifier, and installs nothing by itself.
 
 ## What it does
