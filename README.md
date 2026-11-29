@@ -22,7 +22,11 @@ One line, no admin needed, into `%LOCALAPPDATA%\Programs\PoliView` with a Start 
 
     irm https://github.com/milika/PoliViewPublic/raw/main/install.ps1 | iex
 
-In a command prompt (also Windows 7/8.1; run it as administrator the first time so the installer can switch TLS 1.2 on for the old PowerShell):
+In Windows 7/8.1, first switch TLS 1.2 on - once, as administrator (GitHub refuses the older protocols the old PowerShell uses):
+
+    powershell -nop -c "reg add 'HKLM\SOFTWARE\Microsoft\.NETFramework\v2.0.50727' /v SchUseStrongCrypto /t REG_DWORD /d 1 /f;reg add 'HKLM\SOFTWARE\Microsoft\.NETFramework\v2.0.50727' /v SystemDefaultTlsVersions /t REG_DWORD /d 1 /f;reg add 'HKLM\SOFTWARE\Wow6432Node\Microsoft\.NETFramework\v2.0.50727' /v SchUseStrongCrypto /t REG_DWORD /d 1 /f;reg add 'HKLM\SOFTWARE\Wow6432Node\Microsoft\.NETFramework\v2.0.50727' /v SystemDefaultTlsVersions /t REG_DWORD /d 1 /f;reg add 'HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Client' /v Enabled /t REG_DWORD /d 1 /f;reg add 'HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Client' /v DisabledByDefault /t REG_DWORD /d 0 /f"
+
+Then, in a command prompt or PowerShell window (Windows 7 up to 11):
 
     powershell -nop -c "iex((New-Object Net.WebClient).DownloadString('https://github.com/milika/PoliViewPublic/raw/main/install.ps1'))"
 
