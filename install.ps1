@@ -32,6 +32,12 @@ if (Test-Path $protocols) {
   }
 }
 
+# KB3140245: WinHTTP (the update check inside the program itself) does not read the SCHANNEL keys on Windows 7/8.1 - its own key
+foreach ($k in @('HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp',
+                 'HKLM:\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp')) {
+  try { Set-ItemProperty -Path $k -Name 'DefaultSecureProtocols' -Value 0x0A00 -Type DWord -ErrorAction Stop } catch { }
+}
+
 $base = 'https://github.com/milika/PoliViewPublic'
 $tmp = Join-Path ([IO.Path]::GetTempPath()) ('poliview-install-' + [Guid]::NewGuid().ToString('N'))
 try {
