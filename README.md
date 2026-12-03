@@ -48,7 +48,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - **Speed and sound:** playback speed 0.25x-4x with the pitch kept, volume, audio delay trim for Bluetooth and soundbars, audio normalization, 2.0 / 5.1 output, loop between two marks (A-B), mirror and flip.
 - **Cut:** mark a start and an end and save that piece in the video's own format, nothing re-encoded.
 - **Snapshots:** a frame as AVIF (10-bit), HJI (keeps HDR), PNG or JPG; a contact sheet of 12 frames with their times; Save As Image, Resize And Save, Crop and Print also work on the frame on screen.
-- The screen saver and sleep are held back only while something plays.
+- The screen saver and sleep are held back while a video plays or is paused (not once it has finished), and while a sound plays.
 - **NVIDIA cards:** if the driver's power saving would make video stutter, Poli View asks once the window is up whether to set *Prefer maximum performance* for itself (Yes / No / Never ask again). Yes writes it into the NVIDIA driver's own settings; to undo it: NVIDIA Control Panel > Manage 3D settings > Program Settings > Poli View > Power management mode.
 
 ### Sound
@@ -63,6 +63,8 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 ### Jellyfin
 - **Open From Jellyfin...** signs in to your own Jellyfin server (name and password or Quick Connect; Find servers looks on your network), and shows libraries, films, series and episodes with search, sorting and watched marks.
 - A film or episode plays in Poli View: it starts where the server says you stopped (Shift+Enter from the beginning), your position is reported back, Next / Previous walk through a series, Tab lists the season, and the server's separate subtitle files are under Subtitle Track.
+- **Send to Desktop:** right click a series, season, episode or film for a desktop shortcut that opens it. The large-text one shows just that season (or film): big rows, one click plays, the next episode follows by itself.
+- **Jellyfin from the command line** (`--jellyfin ...`): sign in, search, open a library or series, play a film by name - see CommandLine.txt.
 - **Jellyfin Settings...** limits what is asked for a slow connection or PC: bitrate (or measured automatically), resolution, HEVC / AV1 / 10-bit conversion, stereo sound.
 
 ### Colour and HDR
@@ -80,7 +82,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 
 ## Windows 7 and 8.1
 
-The same download runs there, in a lighter mode: video is drawn with Direct3D 9 and decoded by the graphics card when it can; pictures and music play as usual. Left out: PDF, JPEG XL and SVG; Save As Image, Crop, Resize and Print; the display calibration; online subtitles, reading text in pictures and subtitle translation; the line that moves with the sound. On an old, weak PC expect films up to about 720p. A secure (`https`) Jellyfin server may need a Microsoft update, and Poli View says which.
+The same download runs there, in a lighter mode: video is drawn with Direct3D 9 and decoded by the graphics card when it can; pictures and music play as usual. Left out: PDF, JPEG XL and SVG; Save As Image, Crop, Resize and Print; the display calibration; picture subtitles such as DVD or Blu-ray ones (text subtitles are shown, without ASS styling) and subtitle translation; reading text in pictures; the line that moves with the sound. On an old, weak PC expect films up to about 720p. A secure (`https`) Jellyfin server may need a Microsoft update, and Poli View says which.
 
 ## Safe with files you don't trust
 
