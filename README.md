@@ -49,6 +49,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - **Cut:** mark a start and an end and save that piece in the video's own format, nothing re-encoded.
 - **Snapshots:** a frame as AVIF (10-bit), HJI (keeps HDR), PNG or JPG; a contact sheet of 12 frames with their times; Save As Image, Resize And Save, Crop and Print also work on the frame on screen.
 - The screen saver and sleep are held back only while something plays.
+- **NVIDIA cards:** if the driver's power saving would make video stutter, Poli View asks once the window is up whether to set *Prefer maximum performance* for itself (Yes / No / Never ask again). Yes writes it into the NVIDIA driver's own settings; to undo it: NVIDIA Control Panel > Manage 3D settings > Program Settings > Poli View > Power management mode.
 
 ### Sound
 - MP3, M4A, M4B (audiobooks with chapters), AAC, FLAC, OGG, Opus, WAV, WMA, AIFF, MKA, AC3, APE, WV and more play in the same window with the same seek bar, speed and audio tracks. The window shows the cover picture when the file has one, otherwise the title, artist and album. Sounds keep their place in a list of their own.
@@ -62,6 +63,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 ### Jellyfin
 - **Open From Jellyfin...** signs in to your own Jellyfin server (name and password or Quick Connect; Find servers looks on your network), and shows libraries, films, series and episodes with search, sorting and watched marks.
 - A film or episode plays in Poli View: it starts where the server says you stopped (Shift+Enter from the beginning), your position is reported back, Next / Previous walk through a series, Tab lists the season, and the server's separate subtitle files are under Subtitle Track.
+- **Jellyfin Settings...** limits what is asked for a slow connection or PC: bitrate (or measured automatically), resolution, HEVC / AV1 / 10-bit conversion, stereo sound.
 
 ### Colour and HDR
 - A linear-light float pipeline; HDR pictures and video (PQ / HLG, BT.2020) are shown in HDR on an HDR screen and fitted to the screen otherwise.
@@ -70,7 +72,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - A one-time check of how the graphics card shows colours.
 
 ### Windows and files
-- **Portable:** nothing is installed; all settings are in `PoliConfig.ini` beside the program, nothing in the registry unless you ask for the optional file associations.
+- **Portable:** nothing is installed; all settings are in `PoliConfig.ini` beside the program, nothing in the registry unless you ask for the optional file associations (the NVIDIA setting above, if you say Yes, is kept by the graphics driver).
 - One window for everything: a file opened while Poli View runs goes to the open window (`/new` for another); several files dropped together make a playlist; the window opens where you left it; fullscreen with the transport bar at the bottom edge; always on top.
 - **File associations** (optional, Settings): for images, videos and sounds, or only for the types nobody else opens; Explorer thumbnails and a preview pane for the types Windows cannot show (JPEG 2000, AVIF, HEIC, WebP, SVG, Netpbm ...); a viewer plugin for Total Commander (F3 and Quick View).
 - Media Info for any file, including the versions of the decoders in use; Open File Location; Copy File Path.
