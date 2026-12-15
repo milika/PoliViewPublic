@@ -86,7 +86,7 @@ The same download runs there, in a lighter mode: video is drawn with Direct3D 9 
 
 ## Safe with files you don't trust
 
-Poli View reads pictures, subtitles and videos that come from outside, so more and more of what reads and processes them is written in Rust, a memory-safe language: the media engine, subtitle files, image headers, EXIF and colour profiles, the colour converters, several picture formats and the program's own rules. Decoders by others (FFmpeg, libheif, pdfium and more) are used unmodified and listed in [LICENCES.md](LICENCES.md).
+Poli View reads pictures, subtitles and videos that come from outside, so from version 2.0 the program itself is written in Rust, a memory-safe language. Decoders by others (FFmpeg, libheif, pdfium and more) are used unmodified and listed in [LICENCES.md](LICENCES.md).
 
 ## Licence
 

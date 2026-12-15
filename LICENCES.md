@@ -137,7 +137,13 @@ Microsoft Visual C++ runtime 14.51.36247.0 - vcruntime140.dll vcruntime140_1.dll
   Used under Microsoft's terms for redistributable code of the Visual C++ runtime:
   https://visualstudio.microsoft.com/license-terms/   (no licence text of Microsoft's is copied here)
 
-Compiled into PoliView.exe / PoliViewThumbs.dll (source code, unmodified):
+PoliView.exe (2.0.0 and newer) is Poli View's own code in Rust 1.100.0 (the standard library is linked in, MIT or Apache-2.0 - Apache-2.0.txt),
+with these crates, unmodified:
+  image-webp 0.2.4 with byteorder-lite and quick-error - MIT or Apache-2.0 - IMG-CRATES-LICENCE.txt, Apache-2.0.txt
+  windows-sys, windows-targets - Microsoft - MIT or Apache-2.0 - Apache-2.0.txt
+  Fluent UI System Icons (the toolbar and menu pictures) - Microsoft - MIT - FLUENT-ICONS-LICENSE.txt - https://github.com/microsoft/fluentui-system-icons
+
+Only in the versions up to 1.132.7, compiled into PoliView.exe / PoliViewThumbs.dll (source code, unmodified):
   Image32 4.9 incl. Clipper2 - Angus Johnson - Boost-1.0 - Boost-1.0.txt - https://github.com/AngusJohnson/Image32
   SVGIconImageList 4.4.8 (SVGInterfaces, Image32SVGFactory) - Ethea - Apache-2.0 - Apache-2.0.txt
     https://github.com/EtheaDev/SVGIconImageList
