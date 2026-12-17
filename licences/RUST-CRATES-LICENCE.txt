@@ -1,7 +1,7 @@
 Licence texts and copyright notices of the Rust crates compiled into Poli View's programs and DLLs.
 Written by tools/rust_licences.py; which crate is in which file is listed in THIRD-PARTY.txt.
 Made from:
-  e2dfcf13528a37352bc5bb61cc5f0b56d5f7ab6c27b760a1a6046238e6a00d7d  Cargo.lock
+  6b9af04f3f077c73b2116c22d2fd7208a7cb8b1a658a84b3180b0c9c4d72a955  Cargo.lock
   199b431fb69d87bbc96e4c237155c73a3c369e89ed8342ab19c109287a3f9b3d  jxl_oxide_c/Cargo.lock
   cee88e314f6ff84f24383bb360dd5be3b80ecbfac7c2b50efbff92dd8bfb15f0  lister/Cargo.lock
   ca7767b0190f4bedb5e22caed4619999d8b887335e33a5b48e075e2a4fa08628  pdf_c/Cargo.lock
