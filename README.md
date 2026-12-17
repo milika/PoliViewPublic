@@ -49,7 +49,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - **Cut:** mark a start and an end and save that piece in the video's own format, nothing re-encoded.
 - **Snapshots:** a frame as AVIF (10-bit), HJI (keeps HDR), PNG or JPG; a contact sheet of 12 frames with their times; Save As Image, Resize And Save, Crop and Print also work on the frame on screen.
 - The screen saver and sleep are held back while a video plays or is paused (not once it has finished), and while a sound plays.
-- **NVIDIA cards:** if the driver's power saving would make video stutter, Poli View asks once the window is up whether to set *Prefer maximum performance* for itself (Yes / No / Never ask again). Yes writes it into the NVIDIA driver's own settings; to undo it: NVIDIA Control Panel > Manage 3D settings > Program Settings > Poli View > Power management mode.
+- **NVIDIA cards:** if the driver's power saving would make video stutter, Poli View can set *Prefer maximum performance* for itself: a checkbox in the dialog of the first start, later *Set NVIDIA To Maximum Performance* in Settings. It is written into the NVIDIA driver's own settings; to undo it: NVIDIA Control Panel > Manage 3D settings > Program Settings > Poli View > Power management mode.
 
 ### Sound
 - MP3, M4A, M4B (audiobooks with chapters), AAC, FLAC, OGG, Opus, WAV, WMA, AIFF, MKA, AC3, APE, WV and more play in the same window with the same seek bar, speed and audio tracks. The window shows the cover picture when the file has one, otherwise the title, artist and album. Sounds keep their place in a list of their own.
@@ -74,8 +74,8 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - A one-time check of how the graphics card shows colours.
 
 ### Windows and files
-- **Portable:** nothing is installed; all settings are in `PoliConfig.ini` beside the program, nothing in the registry unless you ask for the optional file associations (the NVIDIA setting above, if you say Yes, is kept by the graphics driver).
-- One window for everything: a file opened while Poli View runs goes to the open window (`/new` for another); several files dropped together make a playlist; the window opens where you left it; fullscreen with the transport bar at the bottom edge; always on top.
+- **Portable:** nothing is installed; all settings are in `PoliConfig.ini` beside the program, nothing in the registry unless you ask for the optional file associations (the NVIDIA setting above, if you choose it, is kept by the graphics driver).
+- One window each for pictures, videos and music: a file opened while Poli View runs goes to the open window of its kind (`/new` for another); several files dropped together make a playlist; the window opens where you left it; fullscreen with the transport bar at the bottom edge; always on top.
 - **File associations** (optional, Settings): for images, videos and sounds, or only for the types nobody else opens; Explorer thumbnails and a preview pane for the types Windows cannot show (JPEG 2000, AVIF, HEIC, WebP, SVG, Netpbm ...); a viewer plugin for Total Commander (F3 and Quick View).
 - Media Info for any file, including the versions of the decoders in use; Open File Location; Copy File Path.
 - Updates: a check once a day (switch it off in the menu), nothing installed by itself.
