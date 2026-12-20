@@ -48,7 +48,7 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - **Speed and sound:** playback speed 0.25x-4x with the pitch kept, volume, audio delay trim for Bluetooth and soundbars, audio normalization, 2.0 / 5.1 output, loop between two marks (A-B), mirror and flip.
 - **Cut:** mark a start and an end and save that piece in the video's own format, nothing re-encoded.
 - **Snapshots:** a frame as AVIF (10-bit), HJI (keeps HDR), PNG or JPG; a contact sheet of 12 frames with their times; Save As Image, Resize And Save, Crop and Print also work on the frame on screen.
-- The screen saver and sleep are held back while a video plays or is paused (not once it has finished), and while a sound plays.
+- The screen saver, display-off and sleep are held back while a video or sound plays. Turn on **Settings > Keep Screen On When Video Is Paused** to extend the hold to paused videos.
 - **NVIDIA cards:** if the driver's power saving would make video stutter, Poli View can set *Prefer maximum performance* for itself: a checkbox in the dialog of the first start, later *Set NVIDIA To Maximum Performance* in Settings. It is written into the NVIDIA driver's own settings; to undo it: NVIDIA Control Panel > Manage 3D settings > Program Settings > Poli View > Power management mode.
 
 ### Sound
@@ -66,6 +66,14 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - **Send to Desktop:** right click a series, season, episode or film for a desktop shortcut that opens it. The large-text one shows just that season (or film): big rows, one click plays, the next episode follows by itself.
 - **Jellyfin from the command line** (`--jellyfin ...`): sign in, search, open a library or series, play a film by name - see CommandLine.txt.
 - **Jellyfin Settings...** limits what is asked for a slow connection or PC: bitrate (or measured automatically), resolution, HEVC / AV1 / 10-bit conversion, stereo sound.
+
+### YouTube
+
+Choose **Search YouTube...** from the right-click menu to find videos and playlists, see thumbnails and load more results. Enter plays a video or opens a playlist. **Open YouTube Address...** takes video, playlist and channel links.
+
+While a video plays, PgDn / PgUp go to the next / previous video. In Search YouTube, Ctrl+U shows what is up next, Alt+C opens a channel, Alt+L switches between its Videos and Playlists, F5 repeats the search, and Esc goes back one level. Right-click a row for its actions.
+
+Poli View uses no YouTube account or browser cookies. Live streams are unsupported. Picture quality depends on what YouTube offers without an account, often 1080p or lower. YouTube is available outside legacy mode.
 
 ### Colour and HDR
 - A linear-light float pipeline; HDR pictures and video (PQ / HLG, BT.2020) are shown in HDR on an HDR screen and fitted to the screen otherwise.
