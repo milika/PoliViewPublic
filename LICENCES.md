@@ -133,6 +133,8 @@ pvshim.dll, PoliViewThumbs.dll, PoliViewPreview.dll, PoliViewSaver.scr, PoliView
   Poli View's own Rust code; their third-party crates, where there are any, are in the list of Rust libraries below.
 
 Compiled into PoliView.exe as pictures:
+  Noto Sans Regular and SemiBold (embedded PoliViewTV text subsets) - The Noto Project Authors - SIL OFL 1.1 - OFL-1.1-NotoSans.txt
+    https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSans-v2.015
   Fluent UI System Icons (24 px regular and filled; the toolbar and menu pictures) - Microsoft - MIT - FLUENT-ICONS-LICENSE.txt
     https://github.com/microsoft/fluentui-system-icons
 
@@ -142,6 +144,8 @@ Written by tools/rust_licences.py from what cargo links for Windows. Used unmodi
 of all of them are in RUST-CRATES-LICENCE.txt. Source of each: crates.io, at the version named, and the address given.
 
 PoliView.exe (6): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1, windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6
+
+PoliViewTV.exe (42): bitflags 2.13.2, bytemuck 1.25.2, byteorder-lite 0.1.0, core_maths 0.1.1, cosmic-text 0.19.0, font-types 0.11.3, font-types 0.12.7, fontdb 0.23.0, glow 0.18.0, harfrust 0.5.2, hashbrown 0.17.2, image-webp 0.2.4, libm 0.2.16, linebender_resource_handle 0.1.1, log 0.4.35, once_cell 1.21.4, quick-error 2.0.1, rangemap 1.10.0, read-fonts 0.37.0, read-fonts 0.47.0, rustc-hash 2.1.5, self_cell 1.3.0, skrifa 0.40.0, skrifa 0.50.0, slotmap 1.1.1, smallvec 1.16.7, smol_str 0.3.7, stable_deref_trait 1.2.1, swash 0.2.11, tinyvec 1.13.3, ttf-parser 0.25.1, unicode-bidi 0.3.18, unicode-linebreak 0.1.5, unicode-script 0.5.9, unicode-segmentation 1.14.0, windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6, yazi 0.2.2, yoke 0.8.4, zeno 0.3.3, zerofrom 0.1.8
 
 PoliViewThumbs.dll (3): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1
 
@@ -171,7 +175,7 @@ poliview_translate.dll (59): ahash 0.8.14, aho-corasick 1.1.5, base64 0.13.1, bi
 
 pvshim.dll: no third-party crates
 
-The 237 crates:
+The 260 crates:
   ab_glyph 0.2.32 - Apache-2.0 - https://github.com/alexheretic/ab-glyph
   ab_glyph_rasterizer 0.1.10 - Apache-2.0 - https://github.com/alexheretic/ab-glyph
   adler2 2.0.1 - 0BSD OR MIT OR Apache-2.0 - https://github.com/oyvindln/adler2
@@ -212,6 +216,7 @@ The 237 crates:
   compact_str 0.9.1 - MIT - https://github.com/ParkMyCar/compact_str
   console 0.16.6 - MIT - https://github.com/console-rs/console
   core_maths 0.1.1 - MIT - https://github.com/robertbastian/core_maths
+  cosmic-text 0.19.0 - MIT OR Apache-2.0 - https://github.com/pop-os/cosmic-text
   cpufeatures 0.3.1 - MIT OR Apache-2.0 - https://github.com/RustCrypto/utils
   crc32fast 1.5.4 - MIT OR Apache-2.0 - https://github.com/srijs/rust-crc32fast
   crc32fast 1.5.5 - MIT OR Apache-2.0 - https://github.com/srijs/rust-crc32fast
@@ -234,13 +239,18 @@ The 237 crates:
   flate2 1.1.10 - MIT OR Apache-2.0 - https://github.com/rust-lang/flate2-rs
   flate2 1.1.11 - MIT OR Apache-2.0 - https://github.com/rust-lang/flate2-rs
   float-cmp 0.9.0 - MIT - https://github.com/mikedilger/float-cmp
+  font-types 0.11.3 - MIT OR Apache-2.0 - https://github.com/googlefonts/fontations
+  font-types 0.12.7 - MIT OR Apache-2.0 - https://github.com/googlefonts/fontations
   fontdb 0.23.0 - MIT - https://github.com/RazrFalcon/fontdb
   getrandom 0.3.4 - MIT OR Apache-2.0 - https://github.com/rust-random/getrandom
   getrandom 0.4.3 - MIT OR Apache-2.0 - https://github.com/rust-random/getrandom
   gif 0.13.3 - MIT OR Apache-2.0 - https://github.com/image-rs/image-gif
   gif 0.14.2 - MIT OR Apache-2.0 - https://github.com/image-rs/image-gif
+  glow 0.18.0 - MIT OR Apache-2.0 OR Zlib - https://github.com/grovesNL/glow
   half 2.7.1 - MIT OR Apache-2.0 - https://github.com/VoidStarKat/half-rs
+  harfrust 0.5.2 - MIT - https://github.com/harfbuzz/harfrust
   hashbrown 0.17.1 - MIT OR Apache-2.0 - https://github.com/rust-lang/hashbrown
+  hashbrown 0.17.2 - MIT OR Apache-2.0 - https://github.com/rust-lang/hashbrown
   image 0.25.10 - MIT OR Apache-2.0 - https://github.com/image-rs/image
   image-webp 0.2.4 - MIT OR Apache-2.0 - https://github.com/image-rs/image-webp
   imageproc 0.27.0 - MIT - https://github.com/image-rs/imageproc.git
@@ -270,6 +280,7 @@ The 237 crates:
   libloading 0.9.0 - ISC - https://github.com/nagisa/rust_libloading/
   libloading 0.9.1 - ISC - https://github.com/nagisa/rust_libloading/
   libm 0.2.16 - MIT - https://github.com/rust-lang/compiler-builtins
+  linebender_resource_handle 0.1.1 - Apache-2.0 OR MIT - https://github.com/linebender/raw_resource_handle
   log 0.4.35 - MIT OR Apache-2.0 - https://github.com/rust-lang/log
   loop9 0.1.5 - MIT - https://gitlab.com/kornelski/loop9.git
   macro_rules_attribute 0.2.3 - Apache-2.0 OR MIT OR Zlib - https://github.com/danielhenrymantilla/macro_rules_attribute-rs
@@ -324,12 +335,15 @@ The 237 crates:
   rand_core 0.10.1 - MIT OR Apache-2.0 - https://github.com/rust-random/rand_core
   rand_core 0.9.5 - MIT OR Apache-2.0 - https://github.com/rust-random/rand
   rand_distr 0.6.0 - MIT OR Apache-2.0 - https://github.com/rust-random/rand_distr
+  rangemap 1.10.0 - MIT/Apache-2.0 - https://github.com/jeffparsons/rangemap
   rav1e 0.8.1 - BSD-2-Clause - https://github.com/xiph/rav1e/
   ravif 0.13.0 - BSD-3-Clause - https://github.com/kornelski/cavif-rs
   rawpointer 0.2.1 - MIT/Apache-2.0 - https://github.com/bluss/rawpointer/
   rayon 1.12.0 - MIT OR Apache-2.0 - https://github.com/rayon-rs/rayon
   rayon-cond 0.4.0 - Apache-2.0/MIT - https://github.com/cuviper/rayon-cond
   rayon-core 1.13.0 - MIT OR Apache-2.0 - https://github.com/rayon-rs/rayon
+  read-fonts 0.37.0 - MIT OR Apache-2.0 - https://github.com/googlefonts/fontations
+  read-fonts 0.47.0 - MIT OR Apache-2.0 - https://github.com/googlefonts/fontations
   regex 1.13.1 - MIT OR Apache-2.0 - https://github.com/rust-lang/regex
   regex 1.13.2 - MIT OR Apache-2.0 - https://github.com/rust-lang/regex
   regex-automata 0.4.18 - MIT OR Apache-2.0 - https://github.com/rust-lang/regex
@@ -339,11 +353,13 @@ The 237 crates:
   resvg 0.45.1 - Apache-2.0 OR MIT - https://github.com/linebender/resvg
   rgb 0.8.53 - MIT - https://github.com/kornelski/rust-rgb
   roxmltree 0.20.0 - MIT OR Apache-2.0 - https://github.com/RazrFalcon/roxmltree
+  rustc-hash 2.1.5 - Apache-2.0 OR MIT - https://github.com/rust-lang/rustc-hash
   rustdct 0.7.1 - MIT OR Apache-2.0 - https://github.com/ejmahler/rust_dct
   rustfft 6.4.1 - MIT OR Apache-2.0 - https://github.com/ejmahler/RustFFT
   rustybuzz 0.20.1 - MIT - https://github.com/harfbuzz/rustybuzz
   ryu 1.0.23 - Apache-2.0 OR BSL-1.0 - https://github.com/dtolnay/ryu
   safe_arch 1.2.0 - Zlib OR Apache-2.0 OR MIT - https://github.com/Lokathor/safe_arch
+  self_cell 1.3.0 - Apache-2.0 OR GPL-2.0-only - https://github.com/Voultapher/self_cell
   serde 1.0.229 - MIT OR Apache-2.0 - https://github.com/serde-rs/serde
   serde_core 1.0.229 - MIT OR Apache-2.0 - https://github.com/serde-rs/serde
   serde_json 1.0.154 - MIT OR Apache-2.0 - https://github.com/serde-rs/json
@@ -351,16 +367,21 @@ The 237 crates:
   simd-adler32 0.3.10 - MIT - https://github.com/mcountryman/simd-adler32
   simplecss 0.2.2 - Apache-2.0 OR MIT - https://github.com/linebender/simplecss
   siphasher 1.0.4 - MIT OR Apache-2.0 - https://github.com/jedisct1/rust-siphash
+  skrifa 0.40.0 - MIT OR Apache-2.0 - https://github.com/googlefonts/fontations
+  skrifa 0.50.0 - MIT OR Apache-2.0 - https://github.com/googlefonts/fontations
   slotmap 1.1.1 - Zlib - https://github.com/orlp/slotmap
   smallvec 1.16.4 - MIT OR Apache-2.0 - https://github.com/servo/rust-smallvec
   smallvec 1.16.5 - MIT OR Apache-2.0 - https://github.com/servo/rust-smallvec
   smallvec 1.16.6 - MIT OR Apache-2.0 - https://github.com/smallvec/smallvec
+  smallvec 1.16.7 - MIT OR Apache-2.0 - https://github.com/smallvec/smallvec
+  smol_str 0.3.7 - MIT OR Apache-2.0 - https://github.com/rust-lang/rust-analyzer/tree/master/lib/smol_str
   spm_precompiled 0.1.4 - Apache-2.0 - https://github.com/huggingface/spm_precompiled
   stable_deref_trait 1.2.1 - MIT OR Apache-2.0 - https://github.com/storyyeller/stable_deref_trait
   static_assertions 1.1.0 - MIT OR Apache-2.0 - https://github.com/nvzqz/static-assertions-rs
   strength_reduce 0.2.4 - MIT OR Apache-2.0 - http://github.com/ejmahler/strength_reduce
   strict-num 0.1.1 - MIT - https://github.com/RazrFalcon/strict-num
   svgtypes 0.15.3 - Apache-2.0 OR MIT - https://github.com/linebender/svgtypes
+  swash 0.2.11 - Apache-2.0 OR MIT - https://github.com/dfrg/swash
   target-features 0.1.6 - MIT OR Apache-2.0 - https://github.com/calebzulawski/target-features
   thiserror 2.0.21 - MIT OR Apache-2.0 - https://github.com/dtolnay/thiserror
   tiff 0.11.3 - MIT - https://github.com/image-rs/image-tiff
@@ -377,11 +398,13 @@ The 237 crates:
   unicode-bidi 0.3.18 - MIT OR Apache-2.0 - https://github.com/servo/unicode-bidi
   unicode-bidi-mirroring 0.4.0 - MIT/Apache-2.0 - https://github.com/RazrFalcon/unicode-bidi-mirroring
   unicode-ccc 0.4.0 - MIT/Apache-2.0 - https://github.com/RazrFalcon/unicode-ccc
+  unicode-linebreak 0.1.5 - Apache-2.0 - https://github.com/axelf4/unicode-linebreak
   unicode-normalization 0.1.26 - (MIT OR Apache-2.0) AND Unicode-3.0 - https://github.com/unicode-rs/unicode-normalization
   unicode-normalization-alignments 0.1.12 - MIT/Apache-2.0 - https://github.com/n1t0/unicode-normalization
   unicode-properties 0.1.5 - (MIT OR Apache-2.0) AND Unicode-3.0 - https://github.com/unicode-rs/unicode-properties
   unicode-script 0.5.9 - MIT OR Apache-2.0 - https://github.com/unicode-rs/unicode-script
   unicode-segmentation 1.13.3 - MIT OR Apache-2.0 - https://github.com/unicode-rs/unicode-segmentation
+  unicode-segmentation 1.14.0 - MIT OR Apache-2.0 - https://github.com/unicode-rs/unicode-segmentation
   unicode-vo 0.1.0 - MIT/Apache-2.0 - https://github.com/RazrFalcon/unicode-vo
   unicode-width 0.2.3 - MIT OR Apache-2.0 - https://github.com/unicode-rs/unicode-width
   unicode_categories 0.1.1 - MIT OR Apache-2.0 - https://github.com/swgillespie/unicode-categories
@@ -400,8 +423,12 @@ The 237 crates:
   windows_x86_64_msvc 0.52.6 - MIT OR Apache-2.0 - https://github.com/microsoft/windows-rs
   xmlwriter 0.1.0 - MIT - https://github.com/RazrFalcon/xmlwriter
   y4m 0.8.0 - MIT - https://github.com/image-rs/y4m.git
+  yazi 0.2.2 - Apache-2.0 OR MIT - https://github.com/dfrg/yazi
+  yoke 0.8.4 - Unicode-3.0 - https://github.com/unicode-org/icu4x
+  zeno 0.3.3 - Apache-2.0 OR MIT - https://github.com/dfrg/zeno
   zerocopy 0.8.63 - BSD-2-Clause OR Apache-2.0 OR MIT - https://github.com/google/zerocopy
   zerocopy 0.8.66 - BSD-2-Clause OR Apache-2.0 OR MIT - https://github.com/google/zerocopy
+  zerofrom 0.1.8 - Unicode-3.0 - https://github.com/unicode-org/icu4x
   zip 8.6.0 - MIT - https://github.com/zip-rs/zip2
   zmij 1.0.23 - MIT - https://github.com/dtolnay/zmij
   zune-core 0.4.12 - MIT OR Apache-2.0 OR Zlib - https://github.com/etemesi254/zune-image/tree/dev/zune-core
@@ -445,6 +472,7 @@ End of the Rust libraries.
 - [libyuv-LICENSE.txt](licences/libyuv-LICENSE.txt)
 - [MediaInfoLib-License.html](licences/MediaInfoLib-License.html)
 - [MediaInfoLib-LICENSE.txt](licences/MediaInfoLib-LICENSE.txt)
+- [OFL-1.1-NotoSans.txt](licences/OFL-1.1-NotoSans.txt)
 - [ONNXRUNTIME-LICENSE.txt](licences/ONNXRUNTIME-LICENSE.txt)
 - [ONNXRUNTIME-ThirdPartyNotices.txt](licences/ONNXRUNTIME-ThirdPartyNotices.txt)
 - [openjpeg-LICENSE.txt](licences/openjpeg-LICENSE.txt)

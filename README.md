@@ -26,6 +26,8 @@ Then, in a command prompt or PowerShell window (Windows 7 up to 11):
 
 Download Poli View only from this releases page. Unzip the folder anywhere and run `PoliView.exe`. Poli View checks once a day whether a newer version is on this page (menu: Information > Check For Updates Automatically; switch it off there); it sends only a request for a small version file, with a fixed program name and no identifier, and installs nothing by itself. Poli View can send a small crash report (the error, the end of the session log, your settings; never file names, folders or your user name) when it crashes or hangs, at the next start; menu: Settings > Send Crash Reports Automatically switches it off, and Information > Report A Problem... sends only what you type and tick, after showing it to you. Details, and everything else that uses the network: [privacy.md](privacy.md).
 
+[Screenshots](screenshots/README.md) - pictures of the program, one line each.
+
 ## What it does
 
 One window, one set of keys for pictures, video and sound. Pictures are decoded into linear-light floating-point RGB and everything on screen goes through OpenGL shaders, so scaling, HDR and the display calibration work on the light values, not on gamma-encoded pixels.
@@ -61,19 +63,23 @@ One window, one set of keys for pictures, video and sound. Pictures are decoded 
 - **Translate subtitles** (Windows 10/11): Subtitle Track > Translate Subtitle... turns an English subtitle (a file, the one inside the video, or a picture subtitle read by the text reader) into another language **on your PC**; Translate As You Watch does it while the film plays, Translate Folder... for every video under a folder. The model is downloaded once (Opus-MT, 223 MB; optionally NLLB-200, 912 MB, non-commercial licence); the text is never sent anywhere.
 
 ### Jellyfin
-- **Open From Jellyfin...** signs in to your own Jellyfin server (name and password or Quick Connect; Find servers looks on your network), and shows libraries, films, series and episodes with search, sorting and watched marks.
+- **Open Jellyfin** signs in to your own Jellyfin server (name and password or Quick Connect; Find servers looks on your network), and shows libraries, films, series and episodes with search, sorting and watched marks.
 - A film or episode plays in Poli View: it starts where the server says you stopped (Shift+Enter from the beginning), your position is reported back, Next / Previous walk through a series, Tab lists the season, and the server's separate subtitle files are under Subtitle Track.
 - **Send to Desktop:** right click a series, season, episode or film for a desktop shortcut that opens it. The large-text one shows just that season (or film): big rows, one click plays, the next episode follows by itself.
 - **Jellyfin from the command line** (`--jellyfin ...`): sign in, search, open a library or series, play a film by name - see CommandLine.txt.
-- **Jellyfin Settings...** limits what is asked for a slow connection or PC: bitrate (or measured automatically), resolution, HEVC / AV1 / 10-bit conversion, stereo sound.
+- **Settings...** in the Jellyfin window's toolbar limits what is asked for a slow connection or PC: bitrate (or measured automatically), resolution, HEVC / AV1 / 10-bit conversion, stereo sound.
 
 ### YouTube
 
-Choose **Search YouTube...** from the right-click menu to find videos and playlists, see thumbnails and load more results. Enter plays a video or opens a playlist. **Open YouTube Address...** takes video, playlist and channel links.
+Choose **Open YouTube** from the right-click menu. Type words and press Enter to search, or paste a video, playlist or channel link. Enter plays a video or opens a playlist; results show thumbnails and load more results. **Sign in...** on the toolbar adds your account's Home, Shorts and Subscriptions; the QR code includes the code while the link and spaced code are still shown. **Sign out** forgets the session. The toolbar shows only the applicable account button (Sign in... when signed out, Sign out when signed in).
 
-While a video plays, PgDn / PgUp go to the next / previous video. In Search YouTube, Ctrl+U shows what is up next, Alt+C opens a channel, Alt+L switches between its Videos and Playlists, F5 repeats the search, and Esc goes back one level. Right-click a row for its actions.
+While a video plays, PgDn / PgUp go to the next / previous video. In the YouTube window, Ctrl+U shows what is up next, Alt+C opens a channel, Alt+L switches between its Videos and Playlists, F5 repeats the search, and Esc goes back one level. Right-click a row for its actions.
 
-Poli View uses no YouTube account or browser cookies. Live streams are unsupported. Picture quality depends on what YouTube offers without an account, often 1080p or lower. YouTube is available outside legacy mode.
+You can use YouTube without an account, with no browser cookies; signing in is optional and keeps its session encrypted with Windows DPAPI. Live streams are unsupported. Picture quality depends on what YouTube offers, often 1080p or lower. YouTube is available outside legacy mode.
+
+### PoliViewTV - for the TV
+
+`PoliViewTV.exe`, in the same folder, is the player for a TV and the sofa: your folders, your Jellyfin server and YouTube as rows of large pictures, worked with a remote, a gamepad or the keyboard (OK / Enter opens and pauses, Back / Esc goes back, F2 is Settings, Alt+Enter is fullscreen, `--kiosk` stays fullscreen). The player screen has the next / previous videos, audio and subtitle choice and suggestions. It shares settings, history and the Jellyfin and YouTube sign-ins with Poli View and is updated with it. **Very old or slow PCs may not play 1080p in PoliViewTV.** What it sends: [privacy.md](privacy.md#poliviewtv).
 
 ### Colour and HDR
 - A linear-light float pipeline; HDR pictures and video (PQ / HLG, BT.2020) are shown in HDR on an HDR screen and fitted to the screen otherwise.
