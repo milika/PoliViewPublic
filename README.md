@@ -75,7 +75,7 @@ Choose **Open YouTube** from the right-click menu. Type words and press Enter to
 
 While a video plays, PgDn / PgUp go to the next / previous video. In the YouTube window, Ctrl+U shows what is up next, Alt+C opens a channel, Alt+L switches between its Videos and Playlists, F5 repeats the search, and Esc goes back one level. Right-click a row for its actions.
 
-You can use YouTube without an account, with no browser cookies; signing in is optional and keeps its session encrypted with Windows DPAPI. Live streams are unsupported. Picture quality depends on what YouTube offers, often 1080p or lower. YouTube is available outside legacy mode.
+You can use YouTube without an account, with no browser cookies; signing in is optional and keeps its session encrypted with Windows DPAPI. Live streams are unsupported. Picture quality depends on what YouTube offers, often 1080p or lower. On Windows 7 it plays H.264 up to 720p.
 
 ### PoliViewTV - for the TV
 
