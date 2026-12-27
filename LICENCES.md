@@ -23,15 +23,15 @@ Their licence texts are available at the link above.
 
 FFmpeg 8.1.3 - avcodec-62.dll avformat-62.dll avutil-60.dll swscale-9.dll swresample-6.dll
   Upstream: https://ffmpeg.org   Licence: LGPL-3.0-or-later (this build: --enable-version3, no --enable-gpl) - LGPL-3.0.txt
-  Binary: BtbN FFmpeg-Builds, autobuild-2026-10-27-18-38; avcodec-62.dll is PATCHED (see above), the other four are unmodified (n8.1.3 plus 24 commits of the release/8.1 branch, commit 92611900bb):
-    build scripts: https://github.com/BtbN/FFmpeg-Builds (BtbN removes old daily builds, so that release page is gone)
-    ffmpeg-n8.1.3-24-g92611900bb-win64-lgpl-shared-8.1.zip
-    SHA-256: 6c6167da57decb941a0466b60d95f7f51e4edd6b2d79c24dc4860c1c15701292
+  Binary: BtbN FFmpeg-Builds, autobuild-2026-11-30-12-45 (end-of-month build, retained for two years); avcodec-62.dll is PATCHED (see above), the other four are unmodified (n8.1.3 plus 1018 commits of the release/8.1 branch, commit 945159fc5b, RELEASE 8.1.4):
+    https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-30-12-45
+    https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1.zip
+    SHA-256: ee25bbe9f737686b2184ff119cada3f3db3371e73d9a5839c63feaee84537d4e
   Source: https://ffmpeg.org/releases/ffmpeg-8.1.3.tar.xz  (signature: .tar.xz.asc, key https://ffmpeg.org/ffmpeg-devel.asc)
-    and the branch commit https://git.ffmpeg.org/gitweb/ffmpeg.git/commit/92611900bb
-  avformat-62.dll, avutil-60.dll, swscale-9.dll and swresample-6.dll: Unmodified. Configuration (read from avutil-60.dll): --enable-version3 --enable-shared --disable-static --disable-w32threads --enable-pthreads
-    and the external libraries of the BtbN LGPL build (dav1d, aom, libvpx, libwebp, libass, freetype, fribidi, harfbuzz, openjpeg, openh264 ...),
-    none of them GPL: --disable-libx264 --disable-libx265 --disable-libxvid --disable-libvidstab
+    and the branch commit https://git.ffmpeg.org/gitweb/ffmpeg.git/commit/945159fc5ba05803b630b64bfe62ace6d50b85ad
+  avformat-62.dll, avutil-60.dll, swscale-9.dll and swresample-6.dll: Unmodified. Configuration (read from avutil-60.dll): --enable-version3 --disable-debug --enable-shared --disable-static --disable-w32threads --enable-pthreads --extra-version=20261130
+    and the external libraries of the BtbN LGPL build (dav1d, aom, libvpx, libwebp, libass, freetype, fribidi, harfbuzz, openjpeg, openh264, svtav1, rav1e, libjxl, libplacebo, whisper ...),
+    none of them GPL: --disable-libx264 --disable-libx265 --disable-libxavs2 --disable-libxvid --disable-libvidstab --disable-libdavs2 --disable-libdvdread --disable-libdvdnav --disable-libfdk-aac --disable-avisynth --disable-frei0r --disable-librubberband
 
 libheif 1.23.5 - heif.dll   Upstream: https://github.com/strukturag/libheif   Licence: LGPL-3.0 - LGPL-3.0.txt
   Source: https://github.com/strukturag/libheif/releases/download/v1.23.5/libheif-1.23.5.tar.gz
@@ -149,17 +149,17 @@ Rust libraries compiled into Poli View's own programs and DLLs
 Written by tools/rust_licences.py from what cargo links for Windows (Android where named). Source used unmodified; the licence texts and copyright notices
 of all of them are in RUST-CRATES-LICENCE.txt. Source of each: crates.io, at the version named, and the address given.
 
-PoliView.exe (6): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1, windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6
+PoliView.exe (79): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, bitflags 1.3.2, bitflags 2.13.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, core_maths 0.1.1, cosmic-text 0.19.0, crc32fast 1.5.6, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, font-types 0.11.3, font-types 0.12.7, fontdb 0.23.0, glow 0.18.0, half 2.7.1, harfrust 0.5.2, hashbrown 0.17.2, image-webp 0.2.4, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, libm 0.2.16, linebender_resource_handle 0.1.1, log 0.4.35, miniz_oxide 0.8.9, miniz_oxide 0.9.1, once_cell 1.21.4, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, rangemap 1.10.0, read-fonts 0.37.0, read-fonts 0.47.0, rustc-hash 2.1.5, self_cell 1.3.0, simd-adler32 0.3.10, skrifa 0.40.0, skrifa 0.50.0, slotmap 1.1.1, smallvec 1.16.7, smol_str 0.3.7, stable_deref_trait 1.2.1, swash 0.2.11, tiff 0.11.3, tinyvec 1.13.3, tracing 0.1.45, tracing-core 0.1.37, ttf-parser 0.25.1, unicode-bidi 0.3.18, unicode-linebreak 0.1.5, unicode-script 0.5.9, unicode-segmentation 1.14.0, weezl 0.1.12, windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6, yazi 0.2.2, yoke 0.8.4, zeno 0.3.3, zerocopy 0.8.66, zerofrom 0.1.8, zune-core 0.4.12, zune-jpeg 0.4.21
 
-PoliViewTV.exe (42): bitflags 2.13.2, bytemuck 1.25.2, byteorder-lite 0.1.0, core_maths 0.1.1, cosmic-text 0.19.0, font-types 0.11.3, font-types 0.12.7, fontdb 0.23.0, glow 0.18.0, harfrust 0.5.2, hashbrown 0.17.2, image-webp 0.2.4, libm 0.2.16, linebender_resource_handle 0.1.1, log 0.4.35, once_cell 1.21.4, quick-error 2.0.1, rangemap 1.10.0, read-fonts 0.37.0, read-fonts 0.47.0, rustc-hash 2.1.5, self_cell 1.3.0, skrifa 0.40.0, skrifa 0.50.0, slotmap 1.1.1, smallvec 1.16.7, smol_str 0.3.7, stable_deref_trait 1.2.1, swash 0.2.11, tinyvec 1.13.3, ttf-parser 0.25.1, unicode-bidi 0.3.18, unicode-linebreak 0.1.5, unicode-script 0.5.9, unicode-segmentation 1.14.0, windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6, yazi 0.2.2, yoke 0.8.4, zeno 0.3.3, zerofrom 0.1.8
+PoliViewTV.exe (80): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, bitflags 1.3.2, bitflags 2.13.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, core_maths 0.1.1, cosmic-text 0.19.0, crc32fast 1.5.6, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, font-types 0.11.3, font-types 0.12.7, fontdb 0.23.0, glow 0.18.0, half 2.7.1, harfrust 0.5.2, hashbrown 0.17.2, image-webp 0.2.4, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, libm 0.2.16, linebender_resource_handle 0.1.1, log 0.4.35, memmap2 0.9.12, miniz_oxide 0.8.9, miniz_oxide 0.9.1, once_cell 1.21.4, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, rangemap 1.10.0, read-fonts 0.37.0, read-fonts 0.47.0, rustc-hash 2.1.5, self_cell 1.3.0, simd-adler32 0.3.10, skrifa 0.40.0, skrifa 0.50.0, slotmap 1.1.1, smallvec 1.16.7, smol_str 0.3.7, stable_deref_trait 1.2.1, swash 0.2.11, tiff 0.11.3, tinyvec 1.13.3, tracing 0.1.45, tracing-core 0.1.37, ttf-parser 0.25.1, unicode-bidi 0.3.18, unicode-linebreak 0.1.5, unicode-script 0.5.9, unicode-segmentation 1.14.0, weezl 0.1.12, windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6, yazi 0.2.2, yoke 0.8.4, zeno 0.3.3, zerocopy 0.8.66, zerofrom 0.1.8, zune-core 0.4.12, zune-jpeg 0.4.21
 
-PoliViewThumbs.dll (3): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1
+PoliViewThumbs.dll (41): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, bitflags 1.3.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, crc32fast 1.5.6, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, half 2.7.1, image-webp 0.2.4, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, miniz_oxide 0.8.9, miniz_oxide 0.9.1, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, simd-adler32 0.3.10, tiff 0.11.3, tracing 0.1.45, tracing-core 0.1.37, weezl 0.1.12, zerocopy 0.8.66, zune-core 0.4.12, zune-jpeg 0.4.21
 
-PoliViewPreview.dll (3): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1
+PoliViewPreview.dll (41): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, bitflags 1.3.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, crc32fast 1.5.6, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, half 2.7.1, image-webp 0.2.4, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, miniz_oxide 0.8.9, miniz_oxide 0.9.1, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, simd-adler32 0.3.10, tiff 0.11.3, tracing 0.1.45, tracing-core 0.1.37, weezl 0.1.12, zerocopy 0.8.66, zune-core 0.4.12, zune-jpeg 0.4.21
 
-PoliViewListerHost.exe (3): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1
+PoliViewListerHost.exe (41): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, bitflags 1.3.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, crc32fast 1.5.6, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, half 2.7.1, image-webp 0.2.4, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, miniz_oxide 0.8.9, miniz_oxide 0.9.1, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, simd-adler32 0.3.10, tiff 0.11.3, tracing 0.1.45, tracing-core 0.1.37, weezl 0.1.12, zerocopy 0.8.66, zune-core 0.4.12, zune-jpeg 0.4.21
 
-PoliViewSaver.scr (3): byteorder-lite 0.1.0, image-webp 0.2.4, quick-error 2.0.1
+PoliViewSaver.scr (42): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, bitflags 1.3.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, crc32fast 1.5.6, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, glow 0.18.0, half 2.7.1, image-webp 0.2.4, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, miniz_oxide 0.8.9, miniz_oxide 0.9.1, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, simd-adler32 0.3.10, tiff 0.11.3, tracing 0.1.45, tracing-core 0.1.37, weezl 0.1.12, zerocopy 0.8.66, zune-core 0.4.12, zune-jpeg 0.4.21
 
 poliview_jellyfin.dll (3): windows-sys 0.59.0, windows-targets 0.52.6, windows_x86_64_msvc 0.52.6
 
@@ -181,9 +181,9 @@ poliview_translate.dll (59): ahash 0.8.14, aho-corasick 1.1.5, base64 0.13.1, bi
 
 pvshim.dll: no third-party crates
 
-Android HTTP adapter (not released yet) (11): cfg-if 1.0.5, getrandom 0.2.17, libc 0.2.192, once_cell 1.21.4, ring 0.17.14, rustls 0.23.49, rustls-pki-types 1.16.0, rustls-webpki 0.103.17, subtle 2.6.1, untrusted 0.9.0, zeroize 1.9.2
+libpv_host_android.so (112): adler2 2.0.1, alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, arrayref 0.3.9, arrayvec 0.7.9, base64 0.22.1, bitflags 1.3.2, bitflags 2.13.2, brotli-decompressor 5.0.3, bytemuck 1.25.2, byteorder-lite 0.1.0, cfg-if 1.0.5, color_quant 1.1.0, core_maths 0.1.1, cosmic-text 0.19.0, crc32fast 1.5.6, data-url 0.3.2, fax 0.2.7, fdeflate 0.3.7, flate2 1.1.11, float-cmp 0.9.0, font-types 0.11.3, font-types 0.12.7, fontdb 0.23.0, getrandom 0.2.17, gif 0.13.3, glow 0.18.0, half 2.7.1, harfrust 0.5.2, hashbrown 0.17.2, image-webp 0.2.4, imagesize 0.13.0, jpeg-encoder 0.6.1, jxl-bitstream 1.1.0, jxl-coding 1.0.1, jxl-color 0.11.0, jxl-frame 0.13.3, jxl-grid 0.6.2, jxl-image 0.13.0, jxl-jbr 0.2.1, jxl-modular 0.11.3, jxl-oxide 0.12.6, jxl-oxide-common 1.0.0, jxl-render 0.12.4, jxl-threadpool 1.0.0, jxl-vardct 0.11.1, kurbo 0.11.3, libc 0.2.192, libm 0.2.16, linebender_resource_handle 0.1.1, log 0.4.35, memmap2 0.9.12, miniz_oxide 0.8.9, miniz_oxide 0.9.1, once_cell 1.21.4, pico-args 0.5.0, pin-project-lite 0.2.19, png 0.17.16, quick-error 2.0.1, rangemap 1.10.0, read-fonts 0.37.0, read-fonts 0.47.0, resvg 0.45.1, rgb 0.8.53, ring 0.17.14, roxmltree 0.20.0, rustc-hash 2.1.5, rustls 0.23.49, rustls-pki-types 1.16.0, rustls-webpki 0.103.17, rustybuzz 0.20.1, self_cell 1.3.0, simd-adler32 0.3.10, simplecss 0.2.2, siphasher 1.0.4, skrifa 0.40.0, skrifa 0.50.0, slotmap 1.1.1, smallvec 1.16.7, smol_str 0.3.7, stable_deref_trait 1.2.1, strict-num 0.1.1, subtle 2.6.1, svgtypes 0.15.3, swash 0.2.11, tiff 0.11.3, tiny-skia 0.11.4, tiny-skia-path 0.11.4, tinyvec 1.13.3, tracing 0.1.45, tracing-core 0.1.37, ttf-parser 0.25.1, unicode-bidi 0.3.18, unicode-bidi-mirroring 0.4.0, unicode-ccc 0.4.0, unicode-linebreak 0.1.5, unicode-properties 0.1.5, unicode-script 0.5.9, unicode-segmentation 1.14.0, unicode-vo 0.1.0, untrusted 0.9.0, usvg 0.45.1, weezl 0.1.12, xmlwriter 0.1.0, yazi 0.2.2, yoke 0.8.4, zeno 0.3.3, zerocopy 0.8.66, zerofrom 0.1.8, zeroize 1.9.2, zune-core 0.4.12, zune-jpeg 0.4.21
 
-The 206 crates:
+The 213 crates:
   adler2 2.0.1 - 0BSD OR MIT OR Apache-2.0 - https://github.com/oyvindln/adler2
   ahash 0.8.12 - MIT OR Apache-2.0 - https://github.com/tkaitchuck/ahash
   ahash 0.8.14 - MIT OR Apache-2.0 - https://github.com/tkaitchuck/ahash
@@ -192,6 +192,7 @@ The 206 crates:
   alloc-stdlib 0.2.4 - BSD-3-Clause - https://github.com/dropbox/rust-alloc-no-stdlib
   arrayref 0.3.9 - BSD-2-Clause - https://github.com/droundy/arrayref
   arrayvec 0.7.8 - MIT OR Apache-2.0 - https://github.com/bluss/arrayvec
+  arrayvec 0.7.9 - MIT OR Apache-2.0 - https://github.com/bluss/arrayvec
   base64 0.13.1 - MIT/Apache-2.0 - https://github.com/marshallpierce/rust-base64
   base64 0.22.1 - MIT OR Apache-2.0 - https://github.com/marshallpierce/rust-base64
   bit-set 0.8.0 - Apache-2.0 OR MIT - https://github.com/contain-rs/bit-set
@@ -213,6 +214,7 @@ The 206 crates:
   cosmic-text 0.19.0 - MIT OR Apache-2.0 - https://github.com/pop-os/cosmic-text
   crc32fast 1.5.4 - MIT OR Apache-2.0 - https://github.com/srijs/rust-crc32fast
   crc32fast 1.5.5 - MIT OR Apache-2.0 - https://github.com/srijs/rust-crc32fast
+  crc32fast 1.5.6 - MIT OR Apache-2.0 - https://github.com/srijs/rust-crc32fast
   crossbeam-deque 0.8.8 - MIT OR Apache-2.0 - https://github.com/crossbeam-rs/crossbeam
   crossbeam-epoch 0.9.21 - MIT OR Apache-2.0 - https://github.com/crossbeam-rs/crossbeam
   crossbeam-utils 0.8.23 - MIT OR Apache-2.0 - https://github.com/crossbeam-rs/crossbeam
@@ -246,6 +248,7 @@ The 206 crates:
   itertools 0.14.0 - MIT OR Apache-2.0 - https://github.com/rust-itertools/itertools
   itertools 0.15.0 - MIT OR Apache-2.0 - https://github.com/rust-itertools/itertools
   itoa 1.0.19 - MIT OR Apache-2.0 - https://github.com/dtolnay/itoa
+  jpeg-encoder 0.6.1 - (MIT OR Apache-2.0) AND IJG - https://github.com/vstroebel/jpeg-encoder
   jxl-bitstream 1.1.0 - MIT OR Apache-2.0 - https://github.com/tirr-c/jxl-oxide.git
   jxl-coding 1.0.1 - MIT OR Apache-2.0 - https://github.com/tirr-c/jxl-oxide.git
   jxl-color 0.11.0 - MIT OR Apache-2.0 - https://github.com/tirr-c/jxl-oxide.git
@@ -270,6 +273,7 @@ The 206 crates:
   matrixmultiply 0.3.11 - MIT/Apache-2.0 - https://github.com/bluss/matrixmultiply/
   maybe-owned 0.3.4 - MIT OR Apache-2.0 - https://github.com/rustonaut/maybe-owned
   memchr 2.8.3 - Unlicense OR MIT - https://github.com/BurntSushi/memchr
+  memmap2 0.9.12 - MIT OR Apache-2.0 - https://github.com/RazrFalcon/memmap2-rs
   minimal-lexical 0.2.1 - MIT/Apache-2.0 - https://github.com/Alexhuszagh/minimal-lexical
   miniz_oxide 0.8.9 - MIT OR Zlib OR Apache-2.0 - https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
   miniz_oxide 0.9.1 - MIT OR Zlib OR Apache-2.0 - https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
@@ -291,6 +295,7 @@ The 206 crates:
   pdfium-render 0.9.5 - MIT OR Apache-2.0 - https://github.com/ajrcarey/pdfium-render
   pico-args 0.5.0 - MIT - https://github.com/RazrFalcon/pico-args
   pin-project-lite 0.2.17 - Apache-2.0 OR MIT - https://github.com/taiki-e/pin-project-lite
+  pin-project-lite 0.2.19 - Apache-2.0 OR MIT - https://github.com/taiki-e/pin-project-lite
   piston-float 1.0.1 - MIT - https://github.com/pistondevelopers/float.git
   png 0.17.16 - MIT OR Apache-2.0 - https://github.com/image-rs/image-png
   png 0.18.1 - MIT OR Apache-2.0 - https://github.com/image-rs/image-png
@@ -352,7 +357,9 @@ The 206 crates:
   tinyvec 1.13.3 - Zlib OR Apache-2.0 OR MIT - https://github.com/Lokathor/tinyvec
   tokenizers 0.23.2 - Apache-2.0 - https://github.com/huggingface/tokenizers
   tracing 0.1.44 - MIT - https://github.com/tokio-rs/tracing
+  tracing 0.1.45 - MIT - https://github.com/tokio-rs/tracing
   tracing-core 0.1.36 - MIT - https://github.com/tokio-rs/tracing
+  tracing-core 0.1.37 - MIT - https://github.com/tokio-rs/tracing
   ttf-parser 0.25.1 - MIT OR Apache-2.0 - https://github.com/harfbuzz/ttf-parser
   unicode-bidi 0.3.18 - MIT OR Apache-2.0 - https://github.com/servo/unicode-bidi
   unicode-bidi-mirroring 0.4.0 - MIT/Apache-2.0 - https://github.com/RazrFalcon/unicode-bidi-mirroring

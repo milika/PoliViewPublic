@@ -1,6 +1,6 @@
 # Poli View - All Features
 
-Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.4.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
+Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.5.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
 
 ## Pictures and documents
 
@@ -52,6 +52,7 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 
 - Loads external `.srt`, `.sub`, `.txt`, `.ass`, and `.ssa` files automatically or by drag-and-drop onto a playing video, with external subtitles preferred over embedded tracks and forced tracks used only when no full track is available.
 - Renders embedded and external ASS / SSA subtitles with full styling (fonts, colours, positioning, fades, and MKV-attached fonts) via libass, renders plain-text subtitles in Poli View's configurable style, and displays Blu-ray (PGS), DVD, and DVB picture subtitles.
+- Numbers subtitle tracks that have no language and no title, guesses the language of the text ones from their words (offline, shown as "guessed", only when clear), and lets a preferred subtitle language pick a guessed track when nothing was chosen.
 - Toggles subtitles (`W`), adjusts timing in ±0.5 s steps (`,` / `.`), scales size from 40% to 300% (`(` / `)`), and lifts vertical position from 0% to 60% (`;` / `'`).
 - Configures font, colours, outline, size, charset, and preferred audio/subtitle languages (ISO 639 codes) under `Settings > Subtitle And Language`.
 - Searches BSPlayer and OpenSubtitles for missing subtitles without an account or API key (`Settings > Find Missing Subtitles Online`), listing results in the Subtitle Track menu and saving the chosen subtitle beside the video.
@@ -81,8 +82,10 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 - Searches YouTube and opens video, playlist, or channel links directly (`Open YouTube` or on the command line) without requiring an account or browser cookies.
 - Optionally signs in via Google's TV device-code flow (with a locally drawn QR code and spaced code), storing the session encrypted with Windows DPAPI, to browse your account's *Home*, *Shorts*, and *Subscriptions*.
 - Navigates playlists and search results with `PgDn` / `PgUp`, views Up Next suggestions (`Ctrl+U`), opens a video's channel (`Alt+C`), switches between Videos and Playlists (`Alt+L`), repeats search (`F5`), and copies links from the row context menu.
+- Plays a video whose HLS playlists YouTube does not serve from its separate video-only and audio-only files, and asks for new addresses when they are refused.
 - Configures maximum resolution, preferred codec (VP9 or H.264), and HDR playback in `Settings > YouTube Settings...` with automatic first-start defaults for your PC (`Use detected`); plays H.264 up to 720p on Windows 7.
 - Downloads a video's picture and sound into one `.mp4` or `.mkv` file without re-encoding, up to your YouTube quality setting, from **Download video** in a video row's right-click menu or with `--youtube-download=<url-or-id> [target]` on the command line; live streams and protected videos are refused.
+- Switches the audio language of a video that has several (dubs), from the *Audio Track* menu or PoliViewTV's audio list: it reopens at the same place, the choice is remembered per video and sets the preferred audio language; the original plays by default.
 - Live streams are not supported.
 
 ## PoliViewTV (10-foot TV interface)
@@ -91,11 +94,13 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 - Displays local drives and folders, Jellyfin libraries/home rows, and YouTube feeds/search as rows of large cards, sharing `PoliConfig.ini`, `PoliHistory.ini`, and Jellyfin/YouTube sign-ins with Poli View.
 - Fits the interface to the TV screen in `Settings > Screen`: `Interface size (%)` scales menus and text from 80% to 130%, and `Screen edges` moves the picture area's corners inside a TV's overscan with the remote, keyboard, gamepad, or mouse.
 - Includes a screensaver (`Settings > Screen`: Off, Dim, Black, or TV channel; Off by default) that starts after 1 to 60 minutes of inactivity when nothing is playing or playback is paused; any remote, keyboard, gamepad, or mouse input ends it. TV channel shuffles already watched local and Jellyfin videos with no immediate repeats and skips missing or failing files.
-- Supports signing in to Jellyfin (Quick Connect or on-screen keyboard, with automatic LAN discovery when no server is saved) and YouTube (QR code) directly inside the TV interface.
+- Supports signing in to Jellyfin (Quick Connect or on-screen keyboard, with automatic LAN discovery when no server is saved) and YouTube (QR code) directly inside the TV interface, from Settings, the Home sign-in cards, or the first-run setup of a new install.
+- The left navigation rail lists Jellyfin and YouTube only while signed in, updating at once on sign-in and sign-out. A saved account stays listed when its server does not answer.
 - Manages Favorites for local files, folders, YouTube videos (saved locally up to 500 items), and Jellyfin items (synced with the Jellyfin server), accessible from the left navigation rail, card menu, and player screen.
 - Player overlay shows clock and finish time, title and metadata, transport and track controls, per-video YouTube quality picker, YouTube Like / Dislike / Subscribe buttons (when signed in), Favorite button, Fit / Fill / Stretch picture size (`Z` / `L3`), stats panel (`J`), seek bar with chapter marks and buffer progress, and a Suggestions grid below the seek bar.
 - Supports YouTube recommendation feedback (*Not interested* and *Don't recommend channel*) and folder sorting (Name, Modified, Size) from the card menu.
 - Remaps all 32 navigation, playback, track, and window controls across keyboard, remote, mouse, and gamepad in `Settings > Controls`.
+- Speaks English, Serbian Cyrillic or Serbian Latin, chosen in first-run setup or Settings.
 - Includes full-screen *Display calibration* (sharing the calibration file with Poli View), music waveform visualizer toggle, subtitle size and preferred audio/subtitle languages, slow-storage mode, and Jellyfin/YouTube quality settings.
 - Supports `--kiosk` and `--windowed` command-line options alongside playback, track, subtitle, and Jellyfin CLI flags.
 
