@@ -1,6 +1,6 @@
 # Poli View - All Features
 
-Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.5.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
+Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.6.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
 
 ## Pictures and documents
 
