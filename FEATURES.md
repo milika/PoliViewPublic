@@ -1,6 +1,6 @@
 # Poli View - All Features
 
-Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.6.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
+Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.7.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
 
 ## Pictures and documents
 
@@ -29,6 +29,7 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 - Sizes picture buffers to the graphics card's own memory, so 4K films no longer stutter after a start or a jump on cards with little memory.
 - Supports `NoQualityFallback=1` in `PoliConfig.ini` to pause and notify instead of silently falling back to software decoding.
 - Steps one frame forward or back (`Right` / `Left`, with a 24-frame instant back buffer), skips ±2 / ±5 / ±10 seconds (`Ctrl`, `Shift`, `Ctrl+Shift` + arrows, adding up while held), skips ±5 seconds with `Ctrl` + mouse wheel, and jumps between key frames (`\` / `/`) or chapters (`PgDn` / `PgUp`).
+- Draws the control bar and seek preview in one row sized from the window: a narrow window shrinks the whole bar, and gaps in the seek line show where chapters start.
 - Shows seek-bar hover previews with timestamp, chapter title, and a thumbnail frame, plus live key-frame scrubbing while dragging the seek bar; defers background thumbnail extraction on slow disks or network drives (`SlowStorage`).
 - Adjusts playback speed from 0.25x to 4x (`-` / `+` or Rewind / Fast-forward buttons) with pitch-preserving time stretching and an automatic speed governor that steps down if the PC drops frames.
 - Switches audio tracks, displays video tracks, repeats between two marks (`L`, A-B loop), and mirrors left-right (`X`) or flips top-bottom (`Y`).
@@ -72,6 +73,9 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 
 - Connects to your own Jellyfin server (`Open Jellyfin`) using username/password or Quick Connect, with optional LAN server discovery (`Find servers`) and optional saved sign-in (`Stay signed in` / `Sign out`).
 - Browses *Continue watching*, *Next up*, video libraries, series, seasons, and episodes with column sorting, search (`/` or `Ctrl+F`), refresh (`F5`), and watched-status toggling (`W`).
+- Lists music libraries with *Albums*, *Artists*, *Songs* and *Genres* views and searches artists, albums and songs; albums play on track by track (albums are built from the songs' tags when the server has none).
+- Lists audio and video playlists in Poli View and plays them in their saved order from any entry.
+- Shows watched progress bars on Jellyfin and YouTube lists, on PoliViewTV cards and in the local playlist panel.
 - Streams films and episodes in Poli View from the server's resume position (`Shift+Enter` starts from the beginning), reports playback progress back to the server, walks episodes with Next/Previous and a 10-second auto-advance notice, and lists the season in the `Tab` side panel.
 - Lists separate subtitle files hosted by the server under `Subtitle Track`, and automatically selects the preferred language subtitle when the server transcodes a film.
 - Creates desktop shortcuts (`Send to Desktop` and `Send to Desktop - Big Text`) for films, series, seasons, or episodes; the large-text view (`--jellyfin-simple`) shows big rows with watched/resume badges and a Continue button.
@@ -92,6 +96,8 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 
 - Separate executable (`PoliViewTV.exe`) in the same folder designed for TVs and couch use, controlled with a remote, XInput gamepad, keyboard, or mouse.
 - Displays local drives and folders, Jellyfin libraries/home rows, and YouTube feeds/search as rows of large cards, sharing `PoliConfig.ini`, `PoliHistory.ini`, and Jellyfin/YouTube sign-ins with Poli View.
+- Searches local files and folders, Jellyfin and YouTube together from **Search** at the top of the menu.
+- Plays Jellyfin music; at the end of a song or episode the next track of the album or next episode of the series starts.
 - Fits the interface to the TV screen in `Settings > Screen`: `Interface size (%)` scales menus and text from 80% to 130%, and `Screen edges` moves the picture area's corners inside a TV's overscan with the remote, keyboard, gamepad, or mouse.
 - Includes a screensaver (`Settings > Screen`: Off, Dim, Black, or TV channel; Off by default) that starts after 1 to 60 minutes of inactivity when nothing is playing or playback is paused; any remote, keyboard, gamepad, or mouse input ends it. TV channel shuffles already watched local and Jellyfin videos with no immediate repeats and skips missing or failing files.
 - Supports signing in to Jellyfin (Quick Connect or on-screen keyboard, with automatic LAN discovery when no server is saved) and YouTube (QR code) directly inside the TV interface, from Settings, the Home sign-in cards, or the first-run setup of a new install.
@@ -113,6 +119,7 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 ## Windows integration, portability and power tools
 
 - Portable by design: no installer required, stores settings in `PoliConfig.ini` and history/playlists in `PoliHistory.ini` beside the executable, and writes nothing to the registry unless you opt into file associations or the screen saver.
+- A file opened from Explorer or the command line appears without the start picture first.
 - First-start dialog (*Welcome to Poli View*) lets you opt into file associations, the Total Commander plugin, and NVIDIA maximum performance in one step, and never reappears on later starts.
 - Opens pictures, videos, and audio in separate single-instance windows by kind (or multiple windows via `/new` or `Allow Several Windows`), remembers each kind's window position, supports drag-and-drop playlists, and shows a floating `Tab` playlist panel.
 - Follows Windows Light/Dark theme automatically (or forced Light/Dark), supports fullscreen with auto-hiding cursor and edge-revealed title/transport bars, Always On Top, and Recent files filtered by media kind.
