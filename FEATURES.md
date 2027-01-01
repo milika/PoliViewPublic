@@ -1,6 +1,6 @@
 # Poli View - All Features
 
-Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.7.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
+Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and `PoliViewSaver.scr` as of release **2.8.0**. Network and privacy details for each online feature are in [privacy.md](privacy.md).
 
 ## Pictures and documents
 
@@ -103,7 +103,7 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 - Supports signing in to Jellyfin (Quick Connect or on-screen keyboard, with automatic LAN discovery when no server is saved) and YouTube (QR code) directly inside the TV interface, from Settings, the Home sign-in cards, or the first-run setup of a new install.
 - The left navigation rail lists Jellyfin and YouTube only while signed in, updating at once on sign-in and sign-out. A saved account stays listed when its server does not answer.
 - Manages Favorites for local files, folders, YouTube videos (saved locally up to 500 items), and Jellyfin items (synced with the Jellyfin server), accessible from the left navigation rail, card menu, and player screen.
-- Player overlay shows clock and finish time, title and metadata, transport and track controls, per-video YouTube quality picker, YouTube Like / Dislike / Subscribe buttons (when signed in), Favorite button, Fit / Fill / Stretch picture size (`Z` / `L3`), stats panel (`J`), seek bar with chapter marks and buffer progress, and a Suggestions grid below the seek bar.
+- The home screen shows the time. Player overlay shows clock and finish time, title and metadata, transport and track controls, per-video YouTube quality picker, YouTube Like / Dislike / Subscribe buttons (when signed in), Favorite button, Fit / Fill / Stretch picture size (`Z` / `L3`), stats panel (`J`), seek bar with chapter marks and buffer progress, and a Suggestions grid below the seek bar.
 - Supports YouTube recommendation feedback (*Not interested* and *Don't recommend channel*) and folder sorting (Name, Modified, Size) from the card menu.
 - Remaps all 32 navigation, playback, track, and window controls across keyboard, remote, mouse, and gamepad in `Settings > Controls`.
 - Speaks English, Serbian Cyrillic or Serbian Latin, chosen in first-run setup or Settings.
@@ -122,6 +122,8 @@ Every user-visible feature of Poli View (`PoliView.exe`), `PoliViewTV.exe`, and 
 - A file opened from Explorer or the command line appears without the start picture first.
 - First-start dialog (*Welcome to Poli View*) lets you opt into file associations, the Total Commander plugin, and NVIDIA maximum performance in one step, and never reappears on later starts.
 - Opens pictures, videos, and audio in separate single-instance windows by kind (or multiple windows via `/new` or `Allow Several Windows`), remembers each kind's window position, supports drag-and-drop playlists, and shows a floating `Tab` playlist panel.
+- Draws its own slim title bar in the normal window, with square corners and a thin edge on every Windows version (`NativeCaption=1` in `PoliConfig.ini` brings back the Windows title bar).
+- Keeps the title strip, playback controls and popups readable in small windows, using two rows of controls where the width needs it.
 - Follows Windows Light/Dark theme automatically (or forced Light/Dark), supports fullscreen with auto-hiding cursor and edge-revealed title/transport bars, Always On Top, and Recent files filtered by media kind.
 - Registers optional file associations (`Associate With Images / Videos / Sounds` or `Associate With Missing ...`), Explorer thumbnails (including video contact-sheet thumbnails with a local 1 GB WebP thumbnail cache), Explorer preview pane handlers, and a Total Commander Lister plugin (`F3` and `Ctrl+Q`).
 - Shows detailed file metadata and loaded decoder versions in `Media Info` (`I`, savable to text), plus `Open File Location` and `Copy File Path`.
